@@ -1530,7 +1530,7 @@ do
 		}, { Corner(8), Stroke("Border", 0), Pad(6, 6, 6, 6), List(2) })
 		local sc = New("UIScale", { Scale = 0.9, Parent = panel })
 		Tween(sc, { Scale = 1 }, 0.14)
-		local title = Text(panel, "Custom", { Size = UDim2.new(1, 0, 0, 24), Font = T.FontBold, TextSize = 12, TextColor3 = "$Sub", ZIndex = 32 })
+		local title = Text(panel, "Premium", { Size = UDim2.new(1, 0, 0, 24), Font = T.FontBold, TextSize = 12, TextColor3 = "$Sub", ZIndex = 32 })
 		Pad(8, 0, 0, 0).Parent = title
 		for i, name in ipairs(order) do
 			local th = Themes[name]
