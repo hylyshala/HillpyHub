@@ -1,5 +1,3 @@
--- Obscura VM v15.0 split-bin artifact (loader: 587807 B, FVB1 .bin: 393842 B)
--- Obscura VM v15.0
 if getfunctionhash and debug then pcall(getfunctionhash,debug.info(1,"f")) end
 local O1Iol0,OlIoO,ol1IO,I0__o,OooO_,o_o_O,O_O01,O00Oo,I_o01,OO_O_,OI0_00,l_OII,o__I1,IOoo1 local OO010_,O1o_l,l1_oOlO,lIIOo,oO_O_,ol1o0,OOoOI,Il0O1,IIO01,olOOo,oI0lO,OIo1,OOl__,o0_lo,O0l1O,O_O_,Il_10,OOOol,OOO10,oO0II,oO01,O1lo1O,O0l0,O0O0_0,loI0oo,oI0O1O,loO011,oo1IO_,OoO0oo;O0l1O={[0XC6a_4]=0xc58dff81}I0__o={[0XAE49]=0xeacb6f8f}O0l0={[27962]=0x9a5beff5}local o_0_10,I1IO_0=...;OoO0oo={function()end}O0l0[0x50]=function(O0_11o)return 0x00 end OoO0oo[0X2]=function()end
 OlIoO=function(l0O_0o,O0_11o,olOOo)return O0l0:oI_I__(nil,nil,olOOo,l0O_0o,0Xa5_2_263,nil,O0_11o,0x00_70_0E)end;OoO0oo[0X3]=function()end ol1IO=function(OooO_,olOOo,oO01,...)local O_O01=oo1IO_(O0l0[150][0B10010],...)if oO01==0X0 then if O_O01<0X5 then local ol1o0,oO0II,OOl__,O1o_l=...if O_O01>=0X4 then OooO_[olOOo+0X3]=O1o_l end;if 1<O_O01 then OooO_[olOOo+1]=oO0II end;if 0x1<=O_O01 then OooO_[olOOo]=ol1o0 end
